@@ -39,9 +39,10 @@ In de map .github/workflows staat het betand: deploy.yml. Dit bestand wordt bij 
 Het bestand bevat de commando's om het project te installeren, het boek te bouwen en ook te publiceren.
 
 Het publiceren gebeurt in het script door de html output van de build te commiten op de branch gh-pages.
-De inhoud is daarna te bekijken op:: 
-    https://dair-nl.github.io/statistisch_handboek_python/intro.html
-    https://dair-nl.github.io/statistisch_handboek_studiedata/
+De inhoud is daarna te bekijken op:
+
+    [https://dair-nl.github.io/statistisch_handboek_python/intro.html](https://dair-nl.github.io/statistisch_handboek_python/intro.html)
+    [https://dair-nl.github.io/statistisch_handboek_studiedata/](https://dair-nl.github.io/statistisch_handboek_studiedata/)
 
 ## fouten tijdens het bouwen van de site
 
@@ -51,5 +52,7 @@ Bekijk dan eerst de logs van de run, daarin is meestal een aanleiding te vinden 
 Bouw vervolgens de code zelf op je eigen machine. Volg hierbij zo veel mogelijk de stappen zoals beschreven in de deploy.yaml.
 
 Een overzicht van de actions is hier te vinden: 
-    https://github.com/DAIR-nl/statistisch_handboek_python/actions
-    https://github.com/DAIR-nl/statistisch_handboek_studiedata/actions
+
+    [https://github.com/DAIR-nl/statistisch_handboek_studiedata/actions](https://github.com/DAIR-nl/statistisch_handboek_studiedata/actions)
+    [https://github.com/DAIR-nl/statistisch_handboek_python/actions](https://github.com/DAIR-nl/statistisch_handboek_python/actions)
+
