@@ -85,6 +85,6 @@ Push de wijzigingen naar github door middel van:
 ## Pull Request
 
 Een Pull Request is de manier van Github om wijzigingen te delen en in de originele repository te zetten.
-Boven jouw repository staat nu: `This branch is .. commits ahead of shs-python:master`. Klik op `contribute -> Open pull request`.
+Boven jouw repository staat nu: `This branch is .. commits ahead of statistisch_handboek_python:master`. Klik op `contribute -> Open pull request`.
 Dit geeft de mogelijkheid om extra commentaar en uitleg bij jouw wijzigingen te geven.
 Is dat alles klaar, klik op `Create pull request`. Nu is er een PullRequest gemaakt.
