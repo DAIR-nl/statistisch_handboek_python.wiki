@@ -12,22 +12,16 @@ Je kan hier nu zelf aan de slag met de toetsen.
 Note::
     Er wordt verondersteld dat de lezer bekend is met R en/of Python
 
-Voor het statistisch handboek gebruiken we github.
+Voor het Statistisch Handboek gebruiken we github.
 Github: github.com
 
-Voor het lokaal draaien van notebooks is het niet nodig om een account op github te hebben.
+Voor het gebruik van de notebooks is het **niet** nodig om een account op Github te hebben. Maar wil je een bijdrage leveren aan het Statistisch Handboek, dan is wél een account nodig (aan te maken op https://github.com/signup). Een account is gratis.
 
 ## Git en Github
-
-Git is een versie beheersysteem. Github is de centrale plek waar het statistisch handboek beheerd wordt.
+Git is een versiebeheersysteem. Github is de centrale plek waar het statistisch handboek beheerd wordt.
 Met een versie beheersysteem is het mogelijk om te zien wanneer wijzigingen zijn aangebracht. Heel handig om te zien
 waarom een statistische toets is aangepast. Of dat de onderliggende data ververst is.
-Via github is het mogelijk om inzicht te krijgen in de wijzingen.
-
-Voor het gebruik en deelname aan het statistisch handboek wordt het aangeraden om een account aan te maken:
-https://github.com/signup
-
-Een account is gratis.
+Via Github is het mogelijk om inzicht te krijgen in de wijzingen.
 
 Wil je meer weten over het gebruik van Git lees dan het git handboek: https://git-scm.com/book/nl/v2
 Note::
@@ -37,14 +31,15 @@ Note::
 
 ## Ik wil de notebooks lokaal draaien
 
-- installeer git: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
-- installeer python: https://wiki.python.org/moin/BeginnersGuide/Download
-- installeer poetry: https://python-poetry.org/docs/#installing-with-the-official-installer
+- Installeer Git: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+- Installeer Github Desktop: https://desktop.github.com/
+- Installeer Python: https://www.anaconda.com/products/distribution
+- Installeer Poetry: https://python-poetry.org/docs/#installing-with-the-official-installer
 
-- Doe een git checkout: `git clone https://github.com/rvanlaar/shs-python`
+Start Github Desktop clone de repository met het handboek.
 Note::
     Wil je eigen wijzigingen gaan maken en die delen. Maak dan eerst een fork.
-    Ga naar de repo: https://github.com/rvanlaar/shs-python en klik rechtsboven in op Fork.
+    Ga naar de repo: https://github.com/DAIR-nl/statistisch_handboek_python en klik rechtsboven in op Fork.
     en doe daarna een checkout van je eigen repository.
 
 - Draai: `poetry install`
