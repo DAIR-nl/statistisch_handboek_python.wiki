@@ -12,17 +12,14 @@ De code is verdeeld over twee repositories: een voor de R code en een voor de Py
 De Python-repository bevat alleen de Python toetsen.
 
 ## Datasets
-In de uitwerking van de toetsen worden in R en Python dezelfde datasets gebruikt. Die bestaan uit csv-bestanden die door een [stukje R-code](https://github.com/DAIR-nl/statistisch_handboek_studiedata/blob/master/Index_Datasets_opslaan.R) worden gegenereerd. Dat gaat alsvolgt:
+In de uitwerking van de toetsen worden in R en Python dezelfde datasets gebruikt. Die bestaan uit csv-bestanden die door een [stukje R-code](https://github.com/DAIR-nl/statistisch_handboek_studiedata/blob/master/Index_Datasets_opslaan.R) worden gegenereerd. Het genereren van de datasets gaat alsvolgt:
 
     Rscript Index_Datasets_opslaan.R
 
 De losse csv-bestanden worden door het script in de map ```05. Datasets geplaatst```, een zip-bestand met daarin alle csv-bestanden (Datasets_zipbestand) wordt in de root van de repository geplaatst.
+Omdat het R-script dat de datasets maakt in de R-repository zit moeten vervolgens de bestanden naar de map `data/` van de Python-repository worden gekopieerd. Op die manier gebruiken beide repositories dezelfde voorbeelddata in toets-pagina's.
 
-Hoewel de inhoud van de bestanden random is, is de generatie hiervan deterministisch en genereert
-de R-code elke keer dezelfde identieke data.
-
-Kopieer vervolgens de bestanden naar de map `data/` van de Python-repository. Op die manier gebruiken beide repositories dezelfde voorbeelddata in toets-pagina's.
-
+Het script maakt csv-bestanden met randomdata (het gaat dus niet om reëel gegevens). Mits de 'seed' die aan het R-script wordt gegeven hetzelfde is, wordt steeds identieke data gegenereert (het script is dus deterministisch).
 
 ## Github Actions
 Github Actions geeft de mogelijkheid om acties uit te laten voeren door Github: https://github.com/features/actions
